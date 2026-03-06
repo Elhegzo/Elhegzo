@@ -1,6 +1,6 @@
 # Hi, I'm Mostafa 👋
 
-🧩 Product Manager & Scrum Master with experience across multiple industries — I love turning complex problems into simple, user-centred solutions.
+🧩 Product Manager & Scrum Master with experience across multiple industries. I love turning complex problems into simple, user-centred solutions.
 
 🚀 I'm currently exploring new Product Owner opportunities and open to connecting with teams building meaningful products.
 
