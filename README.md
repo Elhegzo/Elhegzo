@@ -8,8 +8,6 @@
 
 ☕️ Let's connect on [LinkedIn](https://www.linkedin.com/in/mostafahegazy1/) — always happy to chat product, agile, or just swap ideas.
 
-👌 You look like someone who ships great things.
-
 ---
 
 ### 🗂️ What I'm working on
